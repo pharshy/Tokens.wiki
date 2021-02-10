@@ -1,6 +1,6 @@
 Tokens - Main Menu
 
-* [[Initial Coin Offerings]]
+* [[White Papers]]
 * [[Smart Contract Basics]]
 * [[Public Blockchains]]
 * [[Next Steps]]
